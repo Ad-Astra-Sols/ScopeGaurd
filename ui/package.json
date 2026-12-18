@@ -1,0 +1,24 @@
+{
+  "name": "scopegaurd-ui",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "vite build"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@primer/octicons-react": "^19.44.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
+  },
+  "private": true
+}

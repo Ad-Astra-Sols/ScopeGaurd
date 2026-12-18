@@ -1,0 +1,12 @@
+*
+!cmd
+!cmd/server
+!cmd/server/*.go
+!cmd/server/*.sql
+!internal
+!go.*
+!ui
+ui/node_modules
+ui/dist
+**/*.pem
+**/.env

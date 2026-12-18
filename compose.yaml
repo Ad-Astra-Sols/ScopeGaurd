@@ -1,0 +1,14 @@
+services:
+  scopegaurd:
+    build: .
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set an admin password}
+      APP_MASTER_KEY: ${APP_MASTER_KEY:?Set a 32-byte hex master key}
+      APP_URL: ${APP_URL:-http://127.0.0.1:8791}
+    ports:
+      - "127.0.0.1:8791:8791"
+    volumes:
+      - audit:/data
+    restart: unless-stopped
+volumes:
+  audit:
